@@ -1,4 +1,4 @@
-const CACHE_NAME = "revisoes-estudos-v4";
+const CACHE_NAME = "revisoes-estudos-v5";
 
 const SHELL = [
   "./",
